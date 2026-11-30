@@ -1,7 +1,7 @@
 {
-  "last_checked_et": "2026-11-30 07:45:17 AM EST",
-  "last_alert_date": "2026-11-24",
-  "last_alert_timestamp_et": "2026-11-24 08:30:21 AM EST",
+  "last_checked_et": "2026-11-30 08:30:23 AM EST",
+  "last_alert_date": "2026-11-30",
+  "last_alert_timestamp_et": "2026-11-30 08:30:23 AM EST",
   "available_targets": [
     "Weller Special Reserve",
     "Weller Antique 107",
@@ -87,8 +87,8 @@
   ],
   "subscriber_state": {
     "davidcreason@gmail.com": {
-      "last_alert_date": "2026-11-24",
-      "last_alert_timestamp_et": "2026-11-24 08:30:21 AM EST",
+      "last_alert_date": "2026-11-30",
+      "last_alert_timestamp_et": "2026-11-30 08:30:23 AM EST",
       "alerted_bottles": [
         "Eagle Rare 10-Year"
       ]
