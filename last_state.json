@@ -1,9 +1,10 @@
 {
-  "last_checked_et": "2026-12-01 07:45:18 AM EST",
+  "last_checked_et": "2026-12-02 07:45:17 AM EST",
   "last_alert_date": "2026-11-30",
   "last_alert_timestamp_et": "2026-11-30 08:30:23 AM EST",
   "available_targets": [
     "Weller Special Reserve",
+    "Eagle Rare 10-Year",
     "Weller Antique 107",
     "Blanton\u2019s Single Barrel",
     "E.H. Taylor Small Batch"
@@ -13,6 +14,7 @@
     "Traveller Whiskey",
     "Sazerac Rye Whiskey",
     "Weller Special Reserve",
+    "Eagle Rare 10-Year",
     "Weller Antique 107",
     "Blanton\u2019s Single Barrel",
     "E.H. Taylor Small Batch",
@@ -43,6 +45,11 @@
       "category": "Daily Offerings"
     },
     {
+      "name": "Eagle Rare 10-Year",
+      "in_stock": true,
+      "category": "Rotating Offerings"
+    },
+    {
       "name": "Weller Antique 107",
       "in_stock": true,
       "category": "Rotating Offerings"
@@ -55,11 +62,6 @@
     {
       "name": "E.H. Taylor Small Batch",
       "in_stock": true,
-      "category": "Rotating Offerings"
-    },
-    {
-      "name": "Eagle Rare 10-Year",
-      "in_stock": false,
       "category": "Rotating Offerings"
     },
     {
