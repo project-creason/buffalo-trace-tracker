@@ -1,23 +1,21 @@
 {
-  "last_checked_et": "2026-12-08 09:00:23 AM EST",
+  "last_checked_et": "2026-12-09 07:15:15 AM EST",
   "last_alert_date": "2026-12-08",
   "last_alert_timestamp_et": "2026-12-08 08:30:21 AM EST",
   "available_targets": [
     "Weller Special Reserve",
-    "Eagle Rare 10-Year",
-    "E.H. Taylor Small Batch",
+    "Weller Antique 107",
     "Blanton\u2019s Single Barrel",
-    "Weller Antique 107"
+    "E.H. Taylor Small Batch"
   ],
   "all_available": [
     "Buffalo Trace Bourbon",
     "Traveller Whiskey",
     "Sazerac Rye Whiskey",
     "Weller Special Reserve",
-    "Eagle Rare 10-Year",
-    "E.H. Taylor Small Batch",
-    "Blanton\u2019s Single Barrel",
     "Weller Antique 107",
+    "Blanton\u2019s Single Barrel",
+    "E.H. Taylor Small Batch",
     "Buffalo Trace Bourbon Cream",
     "Wheatley Vodka",
     "Century Vodka",
@@ -45,12 +43,7 @@
       "category": "Daily Offerings"
     },
     {
-      "name": "Eagle Rare 10-Year",
-      "in_stock": true,
-      "category": "Rotating Offerings"
-    },
-    {
-      "name": "E.H. Taylor Small Batch",
+      "name": "Weller Antique 107",
       "in_stock": true,
       "category": "Rotating Offerings"
     },
@@ -60,8 +53,13 @@
       "category": "Rotating Offerings"
     },
     {
-      "name": "Weller Antique 107",
+      "name": "E.H. Taylor Small Batch",
       "in_stock": true,
+      "category": "Rotating Offerings"
+    },
+    {
+      "name": "Eagle Rare 10-Year",
+      "in_stock": false,
       "category": "Rotating Offerings"
     },
     {
